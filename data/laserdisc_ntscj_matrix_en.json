@@ -1,0 +1,98 @@
+[
+  {
+    "id": "format-clv",
+    "topic": "Disc Format: CLV (Extended Play)",
+    "technical_spec": "Constant Linear Velocity",
+    "capacity_or_standard": "Up to 60 min per side (120 min/disc)",
+    "typical_use_in_japan": "Standard movies, concerts, anime features",
+    "european_collector_note": "No perfect freeze-frame unless player includes digital field memory"
+  },
+  {
+    "id": "format-cav",
+    "topic": "Disc Format: CAV (Standard Play)",
+    "technical_spec": "Constant Angular Velocity",
+    "capacity_or_standard": "Max 30 min per side (54,000 frames exact)",
+    "typical_use_in_japan": "Collector box sets, Star Wars, Neon Genesis Evangelion, Akira",
+    "european_collector_note": "Supports frame-by-frame step, crisp freeze-frame & variable slow motion"
+  },
+  {
+    "id": "size-30cm",
+    "topic": "Disc Size: 30cm (12-inch LP size)",
+    "technical_spec": "Standard Album Jacket",
+    "capacity_or_standard": "300mm diameter",
+    "typical_use_in_japan": "95% of Japanese feature films, anime OVA & arcade LaserDiscs",
+    "european_collector_note": "Full vinyl-gatefold artwork + Japanese Obi strip; store vertically only!"
+  },
+  {
+    "id": "size-20cm",
+    "topic": "Disc Size: 20cm (8-inch)",
+    "technical_spec": "Single / Mini LaserDisc",
+    "capacity_or_standard": "200mm diameter",
+    "typical_use_in_japan": "Music singles, anime promos, karaoke clips (~20 min/side)",
+    "european_collector_note": "Requires inner 20cm tray recess on Pioneer/Sony LaserDisc decks"
+  },
+  {
+    "id": "audio-analog-fm",
+    "topic": "Audio Track: Analog FM Stereo",
+    "technical_spec": "Analog FM carriers (2.3 / 2.8 MHz)",
+    "capacity_or_standard": "All 1978-2001 Japanese discs",
+    "typical_use_in_japan": "Older pre-1985 discs or bilingual audio tracks",
+    "european_collector_note": "Contains commentary tracks or isolated Japanese/English audio on dual-mono"
+  },
+  {
+    "id": "audio-pcm-digital",
+    "topic": "Audio Track: Uncompressed 16-bit PCM",
+    "technical_spec": "44.1 kHz Digital Stereo (CD quality)",
+    "capacity_or_standard": "1985+ Japanese NTSC-J discs",
+    "typical_use_in_japan": "Anime & concert LaserDiscs (superior dynamic range)",
+    "european_collector_note": "Player outputs analog RCA + Toslink optical/coaxial digital PCM"
+  },
+  {
+    "id": "audio-ac3-rf",
+    "topic": "Audio Track: Dolby Digital AC-3 RF",
+    "technical_spec": "RF-modulated 384 kbps 5.1 Surround",
+    "capacity_or_standard": "Late-1990s Hollywood & anime titles",
+    "typical_use_in_japan": "Dedicated AC-3 RF OUT jack -> RF Demodulator -> AV Receiver",
+    "european_collector_note": "Requires active AC-3 RF demodulator (standard optical jack cannot decode AC-3 RF)"
+  },
+  {
+    "id": "video-ntscj-525",
+    "topic": "Video Signal: Composite NTSC-J (525i / 59.94Hz)",
+    "technical_spec": "Analog composite encoded natively on disc",
+    "capacity_or_standard": "Composite RCA (best!) or S-Video",
+    "typical_use_in_japan": "Direct composite into Sony Trinitron / 60Hz CRT or RetroTINK 5X/4K",
+    "european_collector_note": "LaserDisc video is stored natively as composite — player comb filter or external RetroTINK comb outperforms basic S-Video"
+  },
+  {
+    "id": "power-100v-japan",
+    "topic": "Power Supply: Japanese 100V AC Players",
+    "technical_spec": "Internal 100V AC transformer (35-60W)",
+    "capacity_or_standard": "Pioneer CLD-R5 / R7G / R9G / DVL-9 / Sony MDP",
+    "typical_use_in_japan": "230V -> 100V Step-Down Transformer (ATABA 200W recommended)",
+    "european_collector_note": "50/60Hz dual compatible on synchronous DC servo decks; NEVER plug 100V deck directly into 230V"
+  },
+  {
+    "id": "condition-laser-rot",
+    "topic": "Inspection: Laser Rot (Adhesive Oxidation)",
+    "technical_spec": "Disc bronze/pinhole snow degradation",
+    "capacity_or_standard": "Visual edge oxidation + playback snow check",
+    "typical_use_in_japan": "Low risk on well-stored Bandai/Pioneer JP pressings; higher on early Sony DADC USA",
+    "european_collector_note": "QuedeJapon physically inspects optical surface & playback before shipping"
+  },
+  {
+    "id": "collectible-obi",
+    "topic": "Collector Value: Japanese Obi Strip & Inserts",
+    "technical_spec": "Vertical paper sash + liner notes",
+    "capacity_or_standard": "Original spine obi card",
+    "typical_use_in_japan": "Essential for Complete-in-Box (CIB) anime & Star Wars collectors",
+    "european_collector_note": "Adds 30-80% collector premium over bare sleeve discs"
+  },
+  {
+    "id": "storage-handling",
+    "topic": "Storage & Shipping from EU Stock",
+    "technical_spec": "Vertical storage, zero warp, no customs risk",
+    "capacity_or_standard": "Bubble-sleeved outside jacket to prevent seam splits",
+    "typical_use_in_japan": "Barcelona EU stock -> 2-4 day safe courier vs long humid sea/air transit",
+    "european_collector_note": "Store strictly upright at 18-24C away from radiators"
+  }
+]
