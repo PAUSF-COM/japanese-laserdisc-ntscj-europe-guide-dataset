@@ -1,0 +1,18 @@
+{
+  "title": "Japanese LaserDisc NTSC-J Europe Guide Dataset",
+  "id": "quedejapon/japanese-laserdisc-ntscj-europe-guide-dataset",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "laserdisc",
+    "ntsc-j",
+    "retro-video",
+    "japanese-media",
+    "pioneer",
+    "collectibles"
+  ],
+  "description": "Technical reference for Japanese NTSC-J LaserDisc collecting in Europe: CLV vs CAV, 30cm vs 20cm, Analog FM/PCM/AC-3 RF audio, 100V players, laser rot & Obi strips (EN/ES)."
+}
